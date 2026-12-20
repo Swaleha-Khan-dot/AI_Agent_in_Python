@@ -71,13 +71,3 @@ If you have enough local compute/memory (for example, 8GB+ RAM for smaller quant
 1. Install and start [Ollama](https://ollama.com/).
 2. Pull a model (e.g., `ollama pull llama3.2` or another model suited to your hardware).
 3. Point your `.env` / agent configuration to your local Ollama instance before running `main.py`.
-
-
-
-
-
-```
-
-
-
-```
