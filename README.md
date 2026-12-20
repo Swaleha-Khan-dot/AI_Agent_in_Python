@@ -1,4 +1,3 @@
-```markdown
 # AI_Agent_in_Python
 
 A Python-based AI agent repository containing core agent logic, tool definitions, environment configuration, and sample research output.
@@ -53,6 +52,10 @@ cp sample.env .env
 
 
 Update `.env` with your chosen provider keys or local Ollama endpoint/model configuration.
+
+```
+
+
 5. **Run the agent**
 ```bash
 python main.py
@@ -69,16 +72,12 @@ If you have enough local compute/memory (for example, 8GB+ RAM for smaller quant
 2. Pull a model (e.g., `ollama pull llama3.2` or another model suited to your hardware).
 3. Point your `.env` / agent configuration to your local Ollama instance before running `main.py`.
 
-## Contributing
 
-Contributions, issues, and feature requests are welcome. Check the repository's [Activity](https://github.com/Swaleha-Khan-dot/AI_Agent_in_Python/activity) and open pull requests or issues as needed.
 
-## License
 
-This project is licensed under the [MIT license](https://github.com/Swaleha-Khan-dot/AI_Agent_in_Python#MIT-1-ov-file).
 
 ```
 
-<FollowUp label="Want me to tailor the Ollama setup steps for your exact main.py code?" query="Tailor the Ollama setup steps and .env configuration for the AI_Agent_in_Python repository."/>
+
 
 ```
