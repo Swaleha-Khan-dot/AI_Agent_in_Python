@@ -42,12 +42,12 @@ A Python-based AI agent repository containing core agent logic, tool definitions
 
 ```
 
+
 2. **Create and activate a virtual environment**
    ```bash
    python -m venv .venv
    source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-
-```
+   ```
 
 
 3. **Install dependencies**
@@ -72,8 +72,8 @@ Update `.env` with your chosen provider keys or local Ollama endpoint/model conf
 5. **Run the agent**
    ```bash
    python main.py
+   ```
 
-```
 
 
 
